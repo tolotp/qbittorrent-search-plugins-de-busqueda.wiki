@@ -1,4 +1,4 @@
-## **Para que los plugins de búsqueda funcionen correctamente en qBittorrent, es necesario tener Python instalado en tu sistema. En este caso esta guía es para Windows.**
+<h1>Para que los plugins de búsqueda funcionen correctamente en qBittorrent, es necesario tener Python instalado en tu sistema. En este caso esta guía es para Windows.</h1>
 
 ### Paso 1: Descarga el instalador
 1. Ingresa a este link de la página oficial de descargas de Python: [python.org/downloads](https://www.python.org/ftp/python/3.13.2/python-3.13.2-amd64.exe)
