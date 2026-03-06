@@ -21,9 +21,9 @@ Aquí te saldrá esta ventana y tienes 2 opciones:
 
 <img width="212" height="107" alt="image" src="https://github.com/user-attachments/assets/ff33c849-6a0a-4f25-86b0-ff60fa9aabbb" />
 
-**1. Si le das click a "Archivo local" tienes que buscar el archivo .py que descargaste, darle doble click y se te instalará.**
+**1. Si le das click a "Archivo local" tienes que entrar al link del plugin, dar click derecho en un espacio vacio y le das a `guardar como` luego buscas el archivo .py que descargaste, darle doble click y se te instalará.**
 
-**2. Si le das click a "Enlace web" se te abrirá una ventana en la que tienes que poner el enlace del plugin, luego darle click en aceptar y se te instalará.** _(Opción recomendada para recibir actualizaciones por si el plugin se daña)**_
+**2. Si le das click a "Enlace web" se te abrirá una ventana en la que tienes que poner el enlace del plugin, luego darle click en aceptar y se te instalará.** _(Opción mas fácil y recomendada para recibir actualizaciones por si el plugin se daña ya que solo le das al botón de `buscar actualizaciones` y si hay una actualización la descargará y actualizará)_
 
 <img width="458" height="128" alt="image" src="https://github.com/user-attachments/assets/394d849d-e8a8-43f4-81f4-f0e3393f31ce" />
 
@@ -31,6 +31,7 @@ Aquí te saldrá esta ventana y tienes 2 opciones:
 Vamos con un ejemplo de instalación de un plugin. Este ejemplo de instalación lo voy a hacer usando el navegador Edge pero debería ser parecido para el navegador que uses.
 
 Vamos a usar el plugin de Uindex, le damos click derecho en donde dice `Clic derecho > copiar enlace`
+
 <img width="903" height="91" alt="image" src="https://github.com/user-attachments/assets/5ea443c3-8056-4cc0-9bb2-372f419dcf70" />
 <img width="756" height="251" alt="image" src="https://github.com/user-attachments/assets/fe8f4a5f-7676-4879-b88a-03c3bb5a38e0" />
 
