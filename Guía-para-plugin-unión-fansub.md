@@ -36,7 +36,7 @@ Si todo va bien te deberían salir los resultados de la búsqueda que hiciste.
 
 **🚨OTROS DATOS A TENER EN CUENTA**
 * Ten en cuenta que estas en un tracker privado y lo que descargues por medio del plugin en qbittorrent va a ir directamente a tus datos bajados(leech) y a tu ratio.
-* Tambien te recomiendo que instales el plugin por medio de `enlace web` para que solo le des al botón de `Buscar actualizaciones` por si el plugin falla por si hay cambios en la web y de este modo se arregle solo actualizándolo o también por si se le añaden mejoras al plugin.
+* Tambien te recomiendo que instales el plugin por medio de `Enlace web` para que solo le des al botón de `Buscar actualizaciones` por si el plugin falla por si hay cambios en la web y de este modo se arregle solo actualizándolo o también por si se le añaden mejoras al plugin.
 * En la parte de `Publicado el` siempre veras en la hora 12:00 a. m. esto se debe a que como esta hecha la web no se pueden ver las horas de subidas de los torrents sin sobrecargar la pagina, entonces por eso están puestas todas las horas en 00:00:00 pero qbittorrent interpreta eso como 12:00 a. m. y lo pone de esa manera.
 
 <div align="center"><img width="138" height="266" alt="image" src="https://github.com/user-attachments/assets/7290be21-bd1a-47ea-9858-f3d0a2bb3f67" /></div>
