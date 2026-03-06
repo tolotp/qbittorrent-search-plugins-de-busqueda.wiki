@@ -10,7 +10,7 @@ Esta guía va a estar hecha para Windows, para ir a nuestra carpeta de usuario h
 
 3. Vas a tu `Disco local (C:)` > `Usuarios` > `Abres la carpeta con tu nombre de usuario`
 
-Este es el archivo que tienes que buscar
+Este es el archivo que tienes que buscar:
 
 <img width="296" height="70" alt="image" src="https://github.com/user-attachments/assets/4fcc0e40-54d4-434c-9cc0-1b4f56a7c582" />
 
