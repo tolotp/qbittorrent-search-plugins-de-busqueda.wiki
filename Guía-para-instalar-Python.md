@@ -28,4 +28,4 @@ Para asegurarnos de que se instaló correctamente:
    python -V
 Te debería salir un texto con:
 `Python 3.13.2`
-Y listo, instalaste python, ya puedes cerrar esa ventana de cmd.
+y listo, instalaste python, ya puedes cerrar esa ventana de cmd.
