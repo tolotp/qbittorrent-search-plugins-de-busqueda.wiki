@@ -8,7 +8,7 @@
 
 ### Paso 2: La instalación
 1. ⚠️ **MUY IMPORTANTE:** Antes de darle a instalar, asegúrate de marcar la casilla en la parte inferior que dice **"Add Python 3.12 to PATH"** con un ☑. Si no marcas esto, qBittorrent no podrá encontrar Python.
-`Imagen de ejemplo con una versión antigua de python _(no instalar esta versión)_`
+`Imagen de ejemplo con una versión antigua de python (no instalar esta versión)`
 <img width="676" height="323" alt="image" src="https://github.com/user-attachments/assets/76fb003c-a3eb-4a74-9bc2-35784c2488f7" />
 
 3. Ahora sí, haz clic en **"Install Now"** y espera a que termine el proceso.
@@ -28,4 +28,4 @@ Para asegurarnos de que se instaló correctamente:
    python -V
 Te debería salir un texto con:
 `Python 3.13.2`
-y listo, instalaste python, ya puedes cerrar esa ventana de cmd.
+Y listo, instalaste python, ya puedes cerrar esa ventana de cmd.
