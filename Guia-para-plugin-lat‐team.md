@@ -1,6 +1,6 @@
 Una vez instalado el plugin de lat-team, se va a crear un archivo .ini en tu carpeta personal `C:\Usuarios\TuNombreDeUsuario` en Windows, o `/home/TuUsuario` en Linux.
 
-**IMPORTANTE: Antes de buscar algo tienes que hacer este proceso sino no te va a funcionar el plugin a la hora de buscar cosas.**
+**⚠️IMPORTANTE: Antes de buscar algo tienes que hacer este proceso sino no te va a funcionar el plugin a la hora de buscar cosas ya que necesitas iniciar sesión.**
 
 Esta guía va a estar hecha para Windows, para ir a nuestra carpeta de usuario hay varias opciones:
 
