@@ -34,6 +34,8 @@ Vamos a usar el plugin de Uindex, le damos click derecho en donde dice `Clic der
 <img width="903" height="91" alt="image" src="https://github.com/user-attachments/assets/5ea443c3-8056-4cc0-9bb2-372f419dcf70" />
 <img width="756" height="251" alt="image" src="https://github.com/user-attachments/assets/fe8f4a5f-7676-4879-b88a-03c3bb5a38e0" />
 
+***
+
 Se nos copiara el link, ahora vamos a qbittorrent y hacemos lo que vimos en pasos anteriores de ir a `Plugins de búsqueda` > `Instalar uno nuevo` > `Enlace web`
 
 Pegamos el link y le damos en `Aceptar`.
@@ -45,7 +47,9 @@ Luego nos aparecerá en nuestra lista de plugins:
 
 Ahora simplemente le damos click en `Cerrar`
 
-Vamos a esta parte y le damos click donde dice `Solo habilitados` y seleccionamos Uindex
+***
+
+Vamos a esta parte y le damos click donde dice `Solo habilitados` y seleccionamos `Uindex`
 <img width="1028" height="74" alt="image" src="https://github.com/user-attachments/assets/e4272872-8435-482d-9ba5-c5b009618af4" />
 
 <img width="722" height="159" alt="image" src="https://github.com/user-attachments/assets/e1af0c2c-f474-414f-b94c-985b1ad98770" />
@@ -59,6 +63,11 @@ Si quieren filtrar algo simplemente le dan click al botón correspondiente, por 
 Si le dan click derecho a un torrent les aparecerá una ventana de opciones
 <img width="757" height="270" alt="image" src="https://github.com/user-attachments/assets/5cf45734-24d7-4083-a2f3-befd752e8cbc" />
 
-* Abrir ventana de descarga: Abre la ventana con la información de lo que tiene dentro el torrent
-* Descargar: Descarga directamente el torrent
-* Abrir la página de la descripción: Abre la pagina del sitio en donde se encuentra el torrent para ver su descripción e con la información del torrent
+* `Abrir ventana de descarga:` Abre la ventana con la información de lo que tiene dentro el torrent.
+* `Descargar:` Descarga directamente el torrent.
+* `Abrir la página de descripción:` Abre la pagina del sitio en donde se encuentra el torrent para ver su descripción e información.
+* `Copiar:` Este es un mini menu en el podemos copiar 3 cosas, el nombre del torrent, el enlace de descarga y el url de la página del torrent.
+
+***
+
+Y esto sería lo básico, felicidades, acabas de instalar tu primer plugin.
