@@ -41,9 +41,9 @@ Ejemplo de como debería quedar:
 
 <img width="1202" height="148" alt="image" src="https://github.com/user-attachments/assets/ee5560d8-c0c6-44bb-8aeb-ffa44d95a7e9" />
 
-_Nota: Censuro mi cookie porque es algo muy importante que no debe compartirse_
+_Nota: Censuro mi cookie porque es algo muy importante que no debe compartirse_.
 
-Eso lo guardas y cierras el editor de texto, ahora vas a qBittorrent y seleccionas el plugin de lat-team y buscas algo para probar
+Eso lo guardas y cierras el editor de texto, ahora vas a qBittorrent y seleccionas el plugin de lat-team y buscas algo para probar.
 
 <img width="1050" height="594" alt="image" src="https://github.com/user-attachments/assets/8ba640ef-fb69-4673-b313-4003584e9fed" />
 
