@@ -55,5 +55,5 @@ si todo va bien te deberían salir los resultados de la búsqueda.
 
 **🚨OTROS DATOS A TENER EN CUENTA**
 * Ten en cuenta que estas en un tracker privado y lo que descargues por medio del plugin en qbittorrent va a ir directamente a tus datos bajados(leech) y a tu ratio, si quieres descargar algo por medio de freeleech te recomiendo que entres a la pagina del torrent.
-* Tambien te recomiendo que instales el plugin por medio de `enlace web` para que solo le des al botón de `Buscar actualizaciones` por si el plugin falla por si hay cambios en la web y de este modo se arregle solo actualizándolo o también por si se le añadan mejoras al plugin.
+* Tambien te recomiendo que instales el plugin por medio de `enlace web` para que solo le des al botón de `Buscar actualizaciones` por si el plugin falla por si hay cambios en la web y de este modo se arregle solo actualizándolo o también por si se le añaden mejoras al plugin.
 * Por limitaciones del mismo qBittorrent no puedo poner algunas de las categorias del tracker ya que las categorias que ves en el plugin son las que qbittorrent deja poner.
