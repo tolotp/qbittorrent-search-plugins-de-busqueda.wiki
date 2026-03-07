@@ -2,6 +2,8 @@ Una vez instalado el plugin de unión fansub, se va a crear un archivo .ini en t
 
 **⚠️IMPORTANTE: Antes de buscar algo tienes que hacer este proceso sino no te va a funcionar el plugin a la hora de buscar cosas ya que necesitas iniciar sesión.**
 
+**⚠️Si no te funciona el plugin revisa que la pagina de torrent y el foro estén funcionando.**
+
 Esta guía va a estar hecha para Windows, para ir a nuestra carpeta de usuario hay varias opciones:
 
 1. Aplastar las teclas windows + r se abrirá una ventana llamada ejecutar, en esa pestaña pones un . solo eso, y le damos a enter y nos mandara a nuestra carpeta de usuario.
