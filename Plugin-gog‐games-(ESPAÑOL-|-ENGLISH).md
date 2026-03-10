@@ -1,4 +1,4 @@
-# ESPAÑOL | [ENGLISH](https://github.com/tolotp/qbittorrent-search-plugins-de-busqueda/wiki/Plugin-gog%E2%80%90games-(ESPA%C3%91OL-%7C-ENGLISH)#english)
+# ESPAÑOL | [ENGLISH (click here)](https://github.com/tolotp/qbittorrent-search-plugins-de-busqueda/wiki/Plugin-gog%E2%80%90games-(ESPA%C3%91OL-%7C-ENGLISH)#english)
 Este plugin tiene algunas características y consideraciones a la hora de usarlo:
 
 1. Debido a limitaciones de la pagina no podrás ver los pesos de los archivos torrent que vas a descargar, pero puedes ver el peso de un torrent haciendo click derecho sobre el nombre > `Abrir ventana de descargas` ahí te mostrara el peso del torrent abajo a la izquierda.
