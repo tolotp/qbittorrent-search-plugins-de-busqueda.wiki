@@ -25,9 +25,15 @@ This plugin has several features and considerations to keep in mind when using i
 
 3. **No Torrent Availability:** Not all games have a torrent option due to the site's own database. If a torrent isn't available, the plugin will display `- No torrent`. You can right-click > `Open description page` to visit the site and see other available download options.
 
+<img width="1039" height="470" alt="image" src="https://github.com/user-attachments/assets/62075ade-b611-46f0-a783-e283bfd43554" />
+
+
 4. **Dead Torrents:** Some games may have dead torrents. This depends on the site; if there are no `seeds`, the torrent will not show any information and nothing will download.
 
 5. **Quick Search Tip:** If you search using **ONLY ONE** of these symbols: `.` `!` `*`, the plugin will display a list of the 50 most recently added torrents on the site.
+
+<img width="1038" height="444" alt="image" src="https://github.com/user-attachments/assets/73670e49-8776-404b-99b9-cfd27e4bc345" />
+
 
 6. **Publication Dates:** Not all torrents or games include information about when they were posted. If this data is missing, that section will appear empty.
 
