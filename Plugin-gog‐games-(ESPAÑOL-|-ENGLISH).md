@@ -7,9 +7,13 @@ Este plugin tiene algunas características y consideraciones a la hora de usarlo
 
 3. No todos los juegos tienen torrent, esto se debe a la propia pagina, el juego te avisara mostrándote `- No torrent` si no tiene, pero puedes hacer click derecho > `Abrir la pagina de descripción` te llevara a la pagina y te mostrara las otras opciones de descarga disponibles que hay.
 
+<img width="1039" height="470" alt="image" src="https://github.com/user-attachments/assets/62075ade-b611-46f0-a783-e283bfd43554" />
+
 4. Hay juegos que pueden tener torrents muertos, esto ya depende de la pagina, si no hay `seeds` el torrent no te mostrara información y no descargara nada.
 
 5. Si en el buscador buscas **SOLO CON UNO** de estos símbolos `.` `!` `*` te mostrara una lista de los últimos 50 torrents agregados al sitio.
+
+<img width="1038" height="444" alt="image" src="https://github.com/user-attachments/assets/73670e49-8776-404b-99b9-cfd27e4bc345" />
 
 6. No todos los torrent o juegos tienen información de cuando fueron publicados en la pagina, si no hay información esa parte se mostrara vacía.
 
