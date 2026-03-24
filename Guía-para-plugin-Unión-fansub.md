@@ -4,13 +4,13 @@ Una vez instalado el plugin de unión fansub, se va a crear un archivo .ini en t
 
 **⚠️Si no te funciona el plugin revisa que la pagina de torrent y el foro estén funcionando.**
 
-Esta guía va a estar hecha para Windows, para ir a nuestra carpeta de usuario hay varias opciones:
+**Esta guía va a estar hecha para Windows, para ir a nuestra carpeta de usuario hay varias opciones:**
 
-1. Aplastar las teclas windows + r se abrirá una ventana llamada ejecutar, en esa pestaña pones un . solo eso, y le damos a enter y nos mandara a nuestra carpeta de usuario.
+1. Aplastar las teclas windows + r se abrirá una ventana llamada ejecutar, en esa pestaña pones un `.` y le damos a enter y nos mandara a nuestra carpeta de usuario.
 
-2. Buscamos en el buscador de windows la palabra "ejecutar" le damos click a ese programa y se abrirá una ventana llamada ejecutar, en esa pestaña pones un . solo eso, y le damos a enter y nos mandara a nuestra carpeta de usuario.
+2. Vas a tu `Disco local (C:)` > `Usuarios` > `Abres la carpeta con tu nombre de usuario`
 
-3. Vas a tu `Disco local (C:)` > `Usuarios` > `Abres la carpeta con tu nombre de usuario`
+3. En el buscador de windows buscas la palabra `ejecutar` le damos click al resultado que nos aparece y se abrirá una ventana llamada ejecutar, en esa pestaña solo pones un `.` y le damos a enter y nos mandara a nuestra carpeta de usuario.
 
 Este es el archivo que tienes que buscar:
 
