@@ -10,11 +10,11 @@
 | 🌍 Público | ![UI](https://www.google.com/s2/favicons?domain=uindex.org)&nbsp;Uindex | 1.0 | Enfocado en el idioma original del contenido y en el idioma ingles, tiene subtitulos multi-idioma o solo subtitulos en ingles, no hay dual audio latino o español.| 05/03/2026
 | 🔒 Privado | ![UF](https://www.google.com/s2/favicons?domain=torrent.unionfansub.com) Unión Fansub | 2.0 |  Contenido mayoritariamente en español castellano o español latino. Si no te funciona el plugin revisa que la pagina del foro y la de torrent esten funcionando| 05/03/2026
 
-**Novedades**
+**Novedades:**
 * **24/03/2026 | Se añadió el plugin de E-Hentai**
 
 * **10/03/2026 | Se añadieron los plugins de gog-games y milkie**
 
 * **06/03/2026 | Se añadió el plugin de nekoBT**
 
-**Si quieres sugerir un sitio/tracker para un plugin lo puedes hacer creando un Issue aquí en github**
+**Si quieres sugerir un sitio/tracker para un plugin lo puedes hacer creando un Issue aquí en github.**
