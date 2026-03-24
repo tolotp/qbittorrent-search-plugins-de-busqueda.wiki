@@ -17,7 +17,7 @@ Antes de instalar cualquier plugin, asegúrate de entender cómo funcionan y de 
 ## ⚙️ 2. Configuración de qBittorrent
 Una vez que tienes Python instalado, es hora de preparar qBittorrent y aprender a instalar los archivos `.py`.
 
-* 🔍 **[Guía para habilitar la búsqueda en qBittorrent](https://github.com/tolotp/qbittorrent-search-plugins-de-busqueda/wiki/Gu%C3%ADa-para-habilitar-la-b%C3%BAsqueda-en-qbit)**
+* 🔍 **[Guía para habilitar la búsqueda en qBittorrent](https://github.com/tolotp/qbittorrent-search-plugins-de-busqueda/wiki/Gu%C3%ADa-para-activar-el-%22Motor-De-B%C3%BAsqueda%22-en-qBittorrent)**
   > *Aprende a activar la pestaña secreta de "Búsqueda" dentro de la interfaz del programa.*
 * 🧩 **[Guía de instalación de un plugin para qBittorrent](https://github.com/tolotp/qbittorrent-search-plugins-de-busqueda/wiki/Guia-de-instalaci%C3%B3n-de-un-plugin-para-qbit)**
   > *El tutorial general sobre cómo añadir cualquier archivo de plugin a tu cliente torrent.*
