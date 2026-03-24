@@ -3,7 +3,7 @@
 
 <h1 align="center">Información sobre los plugins</h1>
 
-| Tipo de tracker | Sitios/Trackers | Ultima actualización del plugin |
+| Tipo de tracker | <div align="center">Sitios/Trackers</div> | Ultima actualización del plugin |
 | :---: | :--- | :---: |
 | 🌍 Público | ![UI](https://e-hentai.org/favicon.ico)&nbsp;E-Hentai | 24/03/2026
 | 🌍 Público | <img src="https://gog-games.to/favicon.ico" width="16" height="16" alt="GG">&nbsp;gog-games | 10/03/2026
@@ -28,7 +28,7 @@
 
 <h1 align="center">Plugin Information</h1>
 
-| Tracker Type | Sites/Trackers | Last Plugin Update |
+| Tracker Type | <div align="center">Sites/Trackers</div> | Last Plugin Update |
 | :---: | :--- | :---: |
 | 🌍 Public | ![UI](https://e-hentai.org/favicon.ico)&nbsp;E-Hentai | 24/03/2026
 | 🌍 Public | <img src="https://gog-games.to/favicon.ico" width="16" height="16" alt="GG">&nbsp;gog-games | 10/03/2026
