@@ -27,6 +27,8 @@ Una vez que tienes Python instalado, es hora de preparar qBittorrent y aprender 
 ## 🔐 3. Guías Específicas por Tracker
 Los trackers privados requieren una configuración adicional para poder buscar en ellos. Elige el tracker que deseas configurar:
 
-* 🟢 **[Guía para plugin Lat-Team](https://github.com/tolotp/qbittorrent-search-plugins-de-busqueda/wiki/Gu%C3%ADa-para-plugin-Lat%E2%80%90team)**
+* 🟢 **[Guía plugin Lat-Team](https://github.com/tolotp/qbittorrent-search-plugins-de-busqueda/wiki/Gu%C3%ADa-para-plugin-Lat%E2%80%90team)**
 
-* 🔵 **[Guía para plugin Unión Fansub](https://github.com/tolotp/qbittorrent-search-plugins-de-busqueda/wiki/Gu%C3%ADa-para-plugin-Uni%C3%B3n-fansub)**
+* 🔵 **[Guía plugin Unión Fansub](https://github.com/tolotp/qbittorrent-search-plugins-de-busqueda/wiki/Gu%C3%ADa-para-plugin-Uni%C3%B3n-fansub)**
+
+* 🔴 **[Guía plugin Milkie](https://github.com/tolotp/qbittorrent-search-plugins-de-busqueda/wiki/Guia-plugin-Milkie)**
