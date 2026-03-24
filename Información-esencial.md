@@ -1,5 +1,5 @@
 > [!NOTE]
-> <h1 align="left"><a href="https://github.com/tolotp/qbittorrent-search-plugins-de-busqueda/wiki/Informaci%C3%B3n-esencial/_edit#plugin-information">:bookmark_tabs: ENGLISH</a></h1>
+> <h1 align="left"><a href="https://github.com/tolotp/qbittorrent-search-plugins-de-busqueda/wiki/Informaci%C3%B3n-esencial/#plugin-information">:bookmark_tabs: ENGLISH</a></h1>
 
 <h1 align="center">Información sobre los plugins</h1>
 
