@@ -5,7 +5,7 @@
 
 | Tipo de tracker | <div align="center">Sitios/Trackers</div> | Ultima actualización del plugin |
 | :---: | :--- | :---: |
-| 🌍 Público | ![UI](https://e-hentai.org/favicon.ico)&nbsp;E-Hentai | 24/03/2026
+| 🌍 Público | ![UI](https://e-hentai.org/favicon.ico)&nbsp;E-Hent4i | 24/03/2026
 | 🌍 Público | <img src="https://gog-games.to/favicon.ico" width="16" height="16" alt="GG">&nbsp;gog-games | 10/03/2026
 | 🔒 Privado | ![LT](https://www.google.com/s2/favicons?domain=lat-team.com)&nbsp;Lat-Team | 06/03/2026
 | 🔒 Privado | ![Mcc](https://www.google.com/s2/favicons?domain=milkie.cc)&nbsp;Milkie | 10/03/2026 
@@ -14,7 +14,7 @@
 | 🔒 Privado | ![UF](https://www.google.com/s2/favicons?domain=torrent.unionfansub.com) Unión Fansub | 05/03/2026
 
 ## Novedades:
-* **24/03/2026 | Se añadió el plugin de E-Hentai**
+* **24/03/2026 | Se añadió el plugin de E-Hent4i**
 
 * **10/03/2026 | Se añadieron los plugins de gog-games y milkie**
 
@@ -30,7 +30,7 @@
 
 | Tracker Type | <div align="center">Sites/Trackers</div> | Last Plugin Update |
 | :---: | :--- | :---: |
-| 🌍 Public | ![UI](https://e-hentai.org/favicon.ico)&nbsp;E-Hentai | 24/03/2026
+| 🌍 Public | ![UI](https://e-hentai.org/favicon.ico)&nbsp;E-Hent4i | 24/03/2026
 | 🌍 Public | <img src="https://gog-games.to/favicon.ico" width="16" height="16" alt="GG">&nbsp;gog-games | 10/03/2026
 | 🔒 Private | ![LT](https://www.google.com/s2/favicons?domain=lat-team.com)&nbsp;Lat-Team | 06/03/2026
 | 🔒 Private | ![Mcc](https://www.google.com/s2/favicons?domain=milkie.cc)&nbsp;Milkie | 10/03/2026 
@@ -39,7 +39,7 @@
 | 🔒 Private | ![UF](https://www.google.com/s2/favicons?domain=torrent.unionfansub.com) Unión Fansub | 05/03/2026
 
 ## Updates:
-* **24/03/2026 | Added the E-Hentai plugin**
+* **24/03/2026 | Added the E-Hent4i plugin**
 
 * **10/03/2026 | Added the gog-games and milkie plugins**
 
