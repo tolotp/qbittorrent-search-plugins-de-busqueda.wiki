@@ -10,7 +10,7 @@
 | 🔒 Privado | ![LT](https://www.google.com/s2/favicons?domain=lat-team.com)&nbsp;Lat-Team | 06/03/2026
 | 🔒 Privado | ![Mcc](https://www.google.com/s2/favicons?domain=milkie.cc)&nbsp;Milkie | 10/03/2026 
 | 🌍 Público | <img src="https://nekobt.to/cdn/pfp/null/64" width="16" height="16" alt="NK">&nbsp;nekoBT | 06/03/2026
-| 🌍 Público | ![UI](https://www.google.com/s2/favicons?domain=uindex.org)&nbsp;Uindex | 05/03/2026
+| 🌍 Público | ![UI](https://www.google.com/s2/favicons?domain=uindex.org)&nbsp;Uindex | 05/03/2026 / Se ha eliminado porque la pagina añadió una proteccion anti scrappers con cloudflare que es dificil de saltarla con las limitaciones de qbittorrent, por lo tanto el plugin ya no funciona.
 | 🔒 Privado | ![UF](https://www.google.com/s2/favicons?domain=torrent.unionfansub.com) Unión Fansub | 05/03/2026
 
 ## Novedades:
@@ -35,7 +35,7 @@
 | 🔒 Private | ![LT](https://www.google.com/s2/favicons?domain=lat-team.com)&nbsp;Lat-Team | 06/03/2026
 | 🔒 Private | ![Mcc](https://www.google.com/s2/favicons?domain=milkie.cc)&nbsp;Milkie | 10/03/2026 
 | 🌍 Public | <img src="https://nekobt.to/cdn/pfp/null/64" width="16" height="16" alt="NK">&nbsp;nekoBT | 06/03/2026
-| 🌍 Public | ![UI](https://www.google.com/s2/favicons?domain=uindex.org)&nbsp;Uindex | 05/03/2026
+| 🌍 Public | ![UI](https://www.google.com/s2/favicons?domain=uindex.org)&nbsp;Uindex | 05/03/2026 / It has been removed because the site added anti-scraping protection via Cloudflare, which is difficult to bypass given the limitations of qBittorrent; consequently, the plugin no longer works.
 | 🔒 Private | ![UF](https://www.google.com/s2/favicons?domain=torrent.unionfansub.com) Unión Fansub | 05/03/2026
 
 ## Updates:
