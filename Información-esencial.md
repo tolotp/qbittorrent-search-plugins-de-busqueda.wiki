@@ -6,7 +6,7 @@
 | Tipo de tracker | <div align="center">Sitios/Trackers</div> | Ultima actualización del plugin |
 | :---: | :--- | :---: |
 | 🌍 Público | ![UI](https://e-hentai.org/favicon.ico)&nbsp;E-Hent4i | 24/03/2026
-| 🌍 Público | <img src="https://gog-games.to/favicon.ico" width="16" height="16" alt="GG">&nbsp;gog-games | 10/03/2026
+| 🌍 Público | <img src="https://gog-games.to/favicon.ico" width="16" height="16" alt="GG">&nbsp;gog-games | 10/03/2026 / La página lamentablemente cerró, por lo tanto el plugin quedó obsoleto.
 | 🔒 Privado | ![LT](https://www.google.com/s2/favicons?domain=lat-team.com)&nbsp;Lat-Team | 06/03/2026
 | 🔒 Privado | ![Mcc](https://www.google.com/s2/favicons?domain=milkie.cc)&nbsp;Milkie | 10/03/2026 
 | 🌍 Público | <img src="https://nekobt.to/cdn/pfp/null/64" width="16" height="16" alt="NK">&nbsp;nekoBT | 06/03/2026
@@ -31,7 +31,7 @@
 | Tracker Type | <div align="center">Sites/Trackers</div> | Last Plugin Update |
 | :---: | :--- | :---: |
 | 🌍 Public | ![UI](https://e-hentai.org/favicon.ico)&nbsp;E-Hent4i | 24/03/2026
-| 🌍 Public | <img src="https://gog-games.to/favicon.ico" width="16" height="16" alt="GG">&nbsp;gog-games | 10/03/2026
+| 🌍 Public | <img src="https://gog-games.to/favicon.ico" width="16" height="16" alt="GG">&nbsp;gog-games | 10/03/2026 / The website unfortunately shut down, so the plugin became obsolete.
 | 🔒 Private | ![LT](https://www.google.com/s2/favicons?domain=lat-team.com)&nbsp;Lat-Team | 06/03/2026
 | 🔒 Private | ![Mcc](https://www.google.com/s2/favicons?domain=milkie.cc)&nbsp;Milkie | 10/03/2026 
 | 🌍 Public | <img src="https://nekobt.to/cdn/pfp/null/64" width="16" height="16" alt="NK">&nbsp;nekoBT | 06/03/2026
